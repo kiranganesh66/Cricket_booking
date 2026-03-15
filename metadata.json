@@ -1,0 +1,5 @@
+{
+  "name": "PitchPerfect - Cricket Booking",
+  "description": "A real-time cricket pitch booking platform with secure authentication and temporary slot reservations.",
+  "requestFramePermissions": []
+}
